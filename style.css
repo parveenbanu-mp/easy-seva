@@ -473,3 +473,14 @@ footer small {
         grid-template-columns: 1fr;
     }
 }
+/* Remove underline from clickable service cards */
+.service-card {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.service-card h3,
+.service-card p {
+    text-decoration: none;
+}
